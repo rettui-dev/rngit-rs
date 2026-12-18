@@ -36,8 +36,8 @@ sha2 = "0.10"
 ed25519-dalek = "2"
 hex = "0.4"
 flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
-rns-runtime = { git = "https://github.com/rettui-dev/rsReticulum", rev = "c568774d80ab16677ad73b09ccc05290983a4115", optional = true }
-rns-identity = { git = "https://github.com/rettui-dev/rsReticulum", rev = "c568774d80ab16677ad73b09ccc05290983a4115", optional = true }
+rns-runtime = { git = "https://github.com/ratspeak/rsReticulum", rev = "aff02626d7a3dbb1080d346086f521577f5af304", optional = true }
+rns-identity = { git = "https://github.com/ratspeak/rsReticulum", rev = "aff02626d7a3dbb1080d346086f521577f5af304", optional = true }
 tokio = { version = "1", features = ["rt", "rt-multi-thread", "time", "sync"], optional = true }
 # For https sources: gix's HTTP client, to add the bundled root certificates.
 reqwest = { version = "0.13", default-features = false, features = ["blocking", "rustls"], optional = true }
