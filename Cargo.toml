@@ -33,7 +33,7 @@ gix-pack = { version = "0.77.0", default-features = false, features = ["generate
 rmpv = "1"
 thiserror = "2"
 sha2 = "0.10"
-ed25519-dalek = "2"
+ed25519-dalek = "3"
 hex = "0.4"
 flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
 rns-runtime = { git = "https://github.com/ratspeak/rsReticulum", rev = "aff02626d7a3dbb1080d346086f521577f5af304", optional = true }
@@ -46,7 +46,7 @@ webpki-root-certs = { version = "1", optional = true }
 [dev-dependencies]
 tempfile = "3"
 serde_json = "1"
-ed25519-dalek = "2"
+ed25519-dalek = "3"
 tokio = { version = "1", features = ["rt", "macros", "time", "sync"] }
 
 [[example]]
